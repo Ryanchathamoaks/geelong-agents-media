@@ -1,0 +1,42 @@
+/* Creative Commons area photos for Popular Areas cards */
+section[data-dfy-section="popular_areas"] a[wire\:key^="popular-area-"] {
+  background-size: cover !important;
+  background-position: center !important;
+}
+
+section[data-dfy-section="popular_areas"] a[wire\:key^="popular-area-"] > span.absolute {
+  background-image: linear-gradient(180deg, rgba(8, 24, 28, 0.15), rgba(8, 24, 28, 0.78)) !important;
+  opacity: 1;
+}
+
+section[data-dfy-section="popular_areas"] a[wire\:key="popular-area-geelong"] {
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Eastern_Beach_Promenade%2C_Geelong%2C_west_view_20230218_1.jpg/1280px-Eastern_Beach_Promenade%2C_Geelong%2C_west_view_20230218_1.jpg") !important;
+}
+
+section[data-dfy-section="popular_areas"] a[wire\:key="popular-area-newtown"] {
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Newtown_Cremorne_Hotel.JPG/1280px-Newtown_Cremorne_Hotel.JPG") !important;
+}
+
+section[data-dfy-section="popular_areas"] a[wire\:key="popular-area-lara"] {
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/0/06/Vlocity_train_at_lara_victoria.jpg") !important;
+}
+
+section[data-dfy-section="popular_areas"] a[wire\:key="popular-area-armstrong-creek"] {
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/New_Fast_Food_Stores_under_construction_at_Armstrong_Creek_Town_Centre.jpg/1280px-New_Fast_Food_Stores_under_construction_at_Armstrong_Creek_Town_Centre.jpg") !important;
+}
+
+section[data-dfy-section="popular_areas"] a[wire\:key="popular-area-ocean-grove"] {
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Beach%2C_Ocean_Grove%2C_Victoria_Australia_000_0137.JPG/1280px-Beach%2C_Ocean_Grove%2C_Victoria_Australia_000_0137.JPG") !important;
+}
+
+section[data-dfy-section="popular_areas"] a[wire\:key="popular-area-geelong-west"] {
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Geelong_West_Town_Hall.JPG/1280px-Geelong_West_Town_Hall.JPG") !important;
+}
+
+section[data-dfy-section="popular_areas"] a[wire\:key="popular-area-north-geelong"] {
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/9/9a/Bulk-grain-pier-north-geelong-australia.jpg") !important;
+}
+
+section[data-dfy-section="popular_areas"] a[wire\:key="popular-area-highton"] {
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Buckley%27s_Falls_viewed_from_the_Geelong_suburb_of_Highton_1.jpg/1280px-Buckley%27s_Falls_viewed_from_the_Geelong_suburb_of_Highton_1.jpg") !important;
+}
